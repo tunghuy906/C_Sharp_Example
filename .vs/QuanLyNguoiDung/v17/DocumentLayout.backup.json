@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\C#_ToTrain\\QuanLyNguoiDung\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FF92D592-3483-4079-A078-A451393729A3}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|c:\\c#_totrain\\quanlynguoidung\\quanlynguoidung\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF92D592-3483-4079-A078-A451393729A3}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF92D592-3483-4079-A078-A451393729A3}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|c:\\c#_totrain\\quanlynguoidung\\quanlynguoidung\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF92D592-3483-4079-A078-A451393729A3}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF92D592-3483-4079-A078-A451393729A3}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|c:\\c#_totrain\\quanlynguoidung\\quanlynguoidung\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF92D592-3483-4079-A078-A451393729A3}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF92D592-3483-4079-A078-A451393729A3}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|c:\\c#_totrain\\quanlynguoidung\\quanlynguoidung\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF92D592-3483-4079-A078-A451393729A3}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF92D592-3483-4079-A078-A451393729A3}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|c:\\c#_totrain\\quanlynguoidung\\quanlynguoidung\\services\\interfaces\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF92D592-3483-4079-A078-A451393729A3}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\services\\interfaces\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF92D592-3483-4079-A078-A451393729A3}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|c:\\c#_totrain\\quanlynguoidung\\quanlynguoidung\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF92D592-3483-4079-A078-A451393729A3}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF92D592-3483-4079-A078-A451393729A3}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|c:\\c#_totrain\\quanlynguoidung\\quanlynguoidung\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF92D592-3483-4079-A078-A451393729A3}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF92D592-3483-4079-A078-A451393729A3}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|c:\\c#_totrain\\quanlynguoidung\\quanlynguoidung\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF92D592-3483-4079-A078-A451393729A3}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF92D592-3483-4079-A078-A451393729A3}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|c:\\c#_totrain\\quanlynguoidung\\quanlynguoidung\\quanlynguoidung.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FF92D592-3483-4079-A078-A451393729A3}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\quanlynguoidung.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF92D592-3483-4079-A078-A451393729A3}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|c:\\c#_totrain\\quanlynguoidung\\quanlynguoidung\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FF92D592-3483-4079-A078-A451393729A3}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\C#_ToTrain\\QuanLyNguoiDung\\QuanLyNguoiDung\\Models\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QuanLyNguoiDung\\Models\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF92D592-3483-4079-A078-A451393729A3}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|c:\\c#_totrain\\quanlynguoidung\\quanlynguoidung\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FF92D592-3483-4079-A078-A451393729A3}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\C#_ToTrain\\QuanLyNguoiDung\\QuanLyNguoiDung\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\C#_ToTrain\\QuanLyNguoiDung\\QuanLyNguoiDung\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "QuanLyNguoiDung\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T09:53:30.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\C#_ToTrain\\QuanLyNguoiDung\\QuanLyNguoiDung\\Services\\Interfaces\\UserService.cs",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\Services\\Interfaces\\UserService.cs",
+              "ToolTip": "C:\\C#_ToTrain\\QuanLyNguoiDung\\QuanLyNguoiDung\\Services\\Interfaces\\UserService.cs",
+              "RelativeToolTip": "QuanLyNguoiDung\\Services\\Interfaces\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T09:47:59.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\C#_ToTrain\\QuanLyNguoiDung\\QuanLyNguoiDung\\Services\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\Services\\Interfaces\\IUserService.cs",
+              "ToolTip": "C:\\C#_ToTrain\\QuanLyNguoiDung\\QuanLyNguoiDung\\Services\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "QuanLyNguoiDung\\Services\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T09:38:35.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "QuanLyNguoiDung",
+              "DocumentMoniker": "C:\\C#_ToTrain\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung.csproj",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\QuanLyNguoiDung.csproj",
+              "ToolTip": "C:\\C#_ToTrain\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung.csproj",
+              "RelativeToolTip": "QuanLyNguoiDung\\QuanLyNguoiDung.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-15T09:35:20.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\C#_ToTrain\\QuanLyNguoiDung\\QuanLyNguoiDung\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\C#_ToTrain\\QuanLyNguoiDung\\QuanLyNguoiDung\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "QuanLyNguoiDung\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T09:23:06.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RolesController.cs",
+              "DocumentMoniker": "C:\\C#_ToTrain\\QuanLyNguoiDung\\QuanLyNguoiDung\\Controllers\\RolesController.cs",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\Controllers\\RolesController.cs",
+              "ToolTip": "C:\\C#_ToTrain\\QuanLyNguoiDung\\QuanLyNguoiDung\\Controllers\\RolesController.cs",
+              "RelativeToolTip": "QuanLyNguoiDung\\Controllers\\RolesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T09:22:43.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\C#_ToTrain\\QuanLyNguoiDung\\QuanLyNguoiDung\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\C#_ToTrain\\QuanLyNguoiDung\\QuanLyNguoiDung\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "QuanLyNguoiDung\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T09:20:38.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\C#_ToTrain\\QuanLyNguoiDung\\QuanLyNguoiDung\\Program.cs",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\Program.cs",
+              "ToolTip": "C:\\C#_ToTrain\\QuanLyNguoiDung\\QuanLyNguoiDung\\Program.cs",
+              "RelativeToolTip": "QuanLyNguoiDung\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T09:18:02.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\C#_ToTrain\\QuanLyNguoiDung\\QuanLyNguoiDung\\Models\\User.cs",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\Models\\User.cs",
+              "ToolTip": "C:\\C#_ToTrain\\QuanLyNguoiDung\\QuanLyNguoiDung\\Models\\User.cs",
+              "RelativeToolTip": "QuanLyNguoiDung\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T09:17:33.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\C#_ToTrain\\QuanLyNguoiDung\\QuanLyNguoiDung\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\Models\\Role.cs",
+              "ToolTip": "C:\\C#_ToTrain\\QuanLyNguoiDung\\QuanLyNguoiDung\\Models\\Role.cs",
+              "RelativeToolTip": "QuanLyNguoiDung\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T09:17:32.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\C#_ToTrain\\QuanLyNguoiDung\\QuanLyNguoiDung\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\C#_ToTrain\\QuanLyNguoiDung\\QuanLyNguoiDung\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "QuanLyNguoiDung\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T09:17:10.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\C#_ToTrain\\QuanLyNguoiDung\\QuanLyNguoiDung\\appsettings.json",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\appsettings.json",
+              "ToolTip": "C:\\C#_ToTrain\\QuanLyNguoiDung\\QuanLyNguoiDung\\appsettings.json",
+              "RelativeToolTip": "QuanLyNguoiDung\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-15T09:00:21.546Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
